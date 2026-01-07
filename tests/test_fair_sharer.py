@@ -1,4 +1,3 @@
-import pytest
 from ex6.fair_sharer import fair_sharer
 
 
